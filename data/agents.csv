@@ -1,0 +1,15 @@
+AgentID,AgentName,Country ID,AgentRegion
+AG001,Agent1,C001,Oceania
+AG002,Agent2,C002,North Asia
+AG003,Agent3,C004,Southeast Asia
+AG004,Agent4,C022,Europe
+AG005,Agent5,C015,South America
+AG006,Agent6,C003,South Asia
+AG007,Agent7,C012,South Asia
+AG008,Agent8,C024,Europe
+AG009,Agent9,C029,Africa
+AG010,Agent10,C027,North America
+AG000,Agent00,C001,Oceania
+AG011,Agent 11,C010,North Asia
+AG012,Agent12,C007,Southeast Asia
+AG999,Direct (No Agent),,
