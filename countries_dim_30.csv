@@ -1,0 +1,32 @@
+CountryID,CountryName,Region,RegionType
+C000,Singapore,Asia,Offshore
+C001,Australia,Oceania,Onshore
+C002,China,Asia,Offshore
+C003,India,Asia,Offshore
+C004,Vietnam,Asia,Offshore
+C005,Indonesia,Asia,Offshore
+C006,Nepal,Asia,Offshore
+C007,Thailand,Asia,Offshore
+C008,Malaysia,Asia,Offshore
+C009,Philippines,Asia,Offshore
+C010,South Korea,Asia,Offshore
+C011,Japan,Asia,Offshore
+C012,Pakistan,Asia,Offshore
+C013,Bangladesh,Asia,Offshore
+C014,Sri Lanka,Asia,Offshore
+C015,Brazil,South America,Offshore
+C016,Chile,South America,Offshore
+C017,Colombia,South America,Offshore
+C018,Peru,South America,Offshore
+C019,Germany,Europe,Offshore
+C020,France,Europe,Offshore
+C021,Italy,Europe,Offshore
+C022,Spain,Europe,Offshore
+C023,Netherlands,Europe,Offshore
+C024,Sweden,Europe,Offshore
+C025,United Kingdom,Europe,Offshore
+C026,United States,North America,Offshore
+C027,Canada,North America,Offshore
+C028,Mexico,North America,Offshore
+C029,Kenya,Africa,Offshore
+C030,Nigeria,Africa,Offshore

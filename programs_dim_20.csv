@@ -1,0 +1,22 @@
+ProgramID,ProgramName,Faculty,Level
+P001,Business,Business,Bachelor
+P002,Marketing,Business,Bachelor
+P003,Finance,Business,Bachelor
+P004,Accounting,Business,Bachelor
+P005,Information Technology,Engineering & IT,Master
+P006,Computer Science,Engineering & IT,Bachelor
+P007,Data Analytics,Engineering & IT,Bachelor
+P008,Cyber Security,Engineering & IT,Master
+P009,Mechanical Engineering,Engineering & IT,Master
+P010,Civil Engineering,Engineering & IT,Master
+P011,Nursing,Health,Bachelor
+P012,Public Health,Health,Master
+P013,Biotechnology,Science,Bachelor
+P014,Environmental Science,Science,Bachelor
+P015,Psychology,Health,Bachelor
+P016,International Relations,Arts,Master
+P017,Education,Arts,Bachelor
+P018,Graphic Design,Arts,Master
+P019,Digital Media,Arts,Master
+P020,Economics,Business,Bachelor
+P000,Foundation,Foundation,Diploma
